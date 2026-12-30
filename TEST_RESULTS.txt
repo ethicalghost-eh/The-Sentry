@@ -1,0 +1,28 @@
+SENTRY 6.0.0 — actual local validation
+Date: 2026-12-29
+Host: Linux x86_64; Python 3.12.16
+Optional engines tested: psutil, yara-python 4.5.4, cryptography, Rust 1.101.0
+
+Integrated Python suite (YARA and locally compiled Rust):
+  Ran 75 tests — PASS, 0 failures, 0 skips.
+Rust unit suite:
+  3 passed, 0 failed.
+Dependency fallback (python3 -S, Rust present):
+  Ran 75 tests — 68 passed, 7 optional-engine skips, 0 failures.
+Built-in safe self-test:
+  6 passed, 0 failed.
+All tests used harmless fixtures, normalized synthetic security events or
+ephemeral test signing keys. No real malware samples, credentials, or attacks
+were used. Not a detection-rate benchmark. Windows, macOS, Kali, Android and
+BSD were not actually tested in those environments. The CI configuration is
+provided but remote CI has not been executed. Native binaries not shipped.
+
+Extracted source ZIP smoke test (no native binaries):
+  Python standard library only: 75 discovered, 67 passed, 8 optional skips.
+  --version: SENTRY 6.0.0
+  --self-test: 6 passed, 0 failed.
+  --catalog-status: 8 local records.
+  --guard-events synthetic fixture: POSSIBLE_INFOSTEALER.
+  --guard harmless folder with no network: INSUFFICIENT_DATA / LIMITED.
+  --scan harmless folder: one analyzed, zero signature/suspicious findings.
+  Original four-choice interactive menu and clean exit displayed.
