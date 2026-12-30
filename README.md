@@ -1,4 +1,4 @@
-# SENTRY 6.0.0
+# SENTRY 10.0.0
 
 **Developed by EthicalGhost** · Local, terminal-based defensive security toolkit.
 
